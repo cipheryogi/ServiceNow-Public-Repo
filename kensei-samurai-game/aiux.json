@@ -1,0 +1,14 @@
+{
+  "name": "Kensei",
+  "projectId": "x-snc-kensei-kensei-samurai-game",
+  "basename": "kensei-samurai-game",
+  "srcDir": "src/lux",
+  "landing": "/home",
+  "createAnalyticsApp": true,
+  "development": {
+    "token": ""
+  },
+  "build": {
+    "exclude": ["**/*.test.js", "**/test/**"]
+  }
+}

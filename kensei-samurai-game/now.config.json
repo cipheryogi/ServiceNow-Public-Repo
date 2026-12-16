@@ -1,0 +1,15 @@
+{
+  "scope": "x_snc_kensei",
+  "scopeId": "6e70ee3a26e444ad8ee447d03fd8f17c",
+  "name": "Kensei",
+  "metadataDir": "src/plugin-xmls",
+  "appOutputDir": "dist-metadata/app",
+  "packageSourceCodeOnInstance": true,
+  "staticContent": {
+    "assets": {
+      "./public/**": {
+        "publicPath": "[$config.aiux.basename]/public"
+      }
+    }
+  }
+}
